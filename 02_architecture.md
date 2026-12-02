@@ -11,6 +11,7 @@
 
 ## 1. Shape of System
 
+
 ### Decision: **Client–Server Arrangement with a Modular Monolithic Backend**
 CampusNest will be structured as a **Client–Server system** where a responsive web frontend communicates over HTTPS with a **single deployable monolithic backend** (organised internally into clean modules for Auth, Listings, Verification/Admin, Inquiries, and Reports).
 
